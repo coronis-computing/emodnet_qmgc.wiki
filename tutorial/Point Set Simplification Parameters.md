@@ -1,1 +1,0 @@
-# Point Set Simplification Parameters
