@@ -16,6 +16,6 @@ In fact, this decoupling between the border simplification and the simplificatio
 * Hierarchy Simplification.
 * Weighted Locally Optimal Projection (WLOP) Simplification.
 
-A precise description of each method can be found in [CGAL's documentation](https://doc.cgal.org/latest/Point_set_processing_3/index.html#title19).
+A precise description of each method and its parameters can be found in [CGAL's documentation](https://doc.cgal.org/latest/Point_set_processing_3/index.html#title19).
 
 
