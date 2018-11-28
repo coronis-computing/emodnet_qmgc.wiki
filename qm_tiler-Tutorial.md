@@ -124,12 +124,12 @@ qm_tiler options::
 
 Since this list is quite large and complex, we divided the explanation of the parameters into the following sections:
 
-* [General Parameters](): global parameters not related to the simplification method used.
-* Since we need to set various parameters for the different levels of the pyramid, we explain in [this page]() the way we designed to set parameters for different zoom levels.
+* [[General Parameters|General Parameters]]: global parameters not related to the simplification method used.
+* Since we need to set various parameters for the different levels of the pyramid, we explain in [[this page|Setting Parameters Per Zoom]] the way we designed to set parameters for different zoom levels.
 * Then, we comment on the different TIN creation methods implemented, and their related parameters:
-    * [Greedy Insertion](): Parameters related to the greedy insertion simplification method.
-    * [Edge Collapse Simplification](): Parameters related to the edge collapse simplification method.
-    * [Point Set Simplification](): Parameters related to the point set simplification methods. In this case, more than a single algorithm for point set simplification can be selected.
+    * [[Greedy Insertion|Greedy Insertion Parameters]]: Parameters related to the greedy insertion simplification method.
+    * [[Edge Collapse Simplification|Edge Collapse Simplification Parameters]]: Parameters related to the edge collapse simplification method.
+    * [[Point Set Simplification|Point Set Simplification Parameters]]: Parameters related to the point set simplification methods. In this case, more than a single algorithm for point set simplification can be selected.
 
 Finally, it is worth mentioning that, for convenience, the parameters can be provided using a configuration file having the typical form of `<name_parameter>=<parameter_value>`. E.g.:
 
