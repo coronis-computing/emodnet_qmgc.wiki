@@ -4,5 +4,5 @@ Library for generating terrain tiles in Cesium's quantized-mesh format from a ra
 
 We provide tutorials for the two main apps in this project:
 
-* [qm_tiler](https://bitbucket.org/ricardcd/emodnet/wiki/tutorial/Tutorial)
-* [dem2tin]()
+* [[qm_tiler|qm_tiler Tutorial]]
+* [[dem2tin|dem2tin Tutorial]]
