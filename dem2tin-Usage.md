@@ -1,4 +1,4 @@
-# dem2tin Tutorial
+# dem2tin
 
 In order to test the different properties of the methods developed to create Triangulated Irregular Networks (TIN), we provide the `dem2tin` tool.
 
