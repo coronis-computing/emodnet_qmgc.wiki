@@ -1,4 +1,4 @@
-# qm_tiler Tutorial #
+# qm_tiler #
 
 The main functionality of the project is provided by the `qm_tiler` app. This tool allows to create tiles in the form of Triangulated Irregular Networks (TIN), in Cesium's [quantized-mesh](https://github.com/AnalyticalGraphicsInc/quantized-mesh) format. It implements several simplification algorithm, each of them having different parameters and properties.
 
