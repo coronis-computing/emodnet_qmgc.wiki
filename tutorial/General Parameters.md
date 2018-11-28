@@ -1,1 +1,0 @@
-The general parameters are global parameters not affected by the concrete simplification algorithm to use.
