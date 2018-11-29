@@ -131,24 +131,3 @@ Since this list is quite large and complex, we divided the explanation of the pa
     * [[Edge Collapse Simplification|Edge Collapse Simplification Parameters]]: Parameters related to the edge collapse simplification method.
     * [[Point Set Simplification|Point Set Simplification Parameters]]: Parameters related to the point set simplification methods. In this case, more than a single algorithm for point set simplification can be selected.
 
-Finally, it is worth mentioning that, for convenience, the parameters can be provided using a configuration file having the typical form of `<name_parameter>=<parameter_value>`. E.g.:
-
-```
-start-zoom = -1
-end-zoom = 0
-bathymetry = true
-samples-per-tile=256
-clip-high = 99999999999
-clip-low = -99999999999
-num-threads = 12
-scheduler = 4connected
-(...)
-```
-
-Then, you should specify this file on the command line using the `-c` or `--config` parameter:
-
-```
-qm_tiler -c config_file.cfg
-```
-
-You can even combine parameters specified in both the command line and a config file (e.g., to use the same parameters for different input files). Just take into account that, if they appear twice, the options in the config file have preference over the ones specified on the command line.
