@@ -50,3 +50,22 @@ We have two parameters governing this process:
 Note the "preferred" word in `--scheduler` description. While the `--scheduler` defines a desired order, we try to spawn the creation of as many tiles as possible (`--num-threads`). Therefore, we keep track of the tiles being processed at each moment, and just spawn the process of the tiles that are not in the 8-neighborhood of already processing tiles. A tile in the preferred order is created "as soon as it is possible", but it may be the case that a tile that comes later in the order defined by the scheduler is executed first because there is no restriction on its neighborhood.
 
 Consecuently, parallellizing the process has an impact on the results! After all, the shape of the borders of the tiles greatly depends on the order in which we decide to process them. Moreover, by parallelizing the tiling as described, the results are not deterministic, since the ordering at which tiles are processed also depends on the processing time required for each tile. Keep this in mind when interpreting the results. Of course, a deterministic result is always possible if we set `--num-threads 1`.
+
+## Other
+Not related to any of the topics above we find two other parameters worth mentioning. First, we have the `--debug-dir`, which is just for debugging purposes. If the user sets a directory, an OFF for each tile will be generated, following the same folders structure as in the output folder.
+
+Finally, for convenience, we have the `--config,-c` parameter, which allows the user to provide the parameters using a configuration instead of having to specify them all on the command line. The configuration file has the typical form of `<name_parameter>=<parameter_value>`. E.g.:
+
+```
+start-zoom = -1
+end-zoom = 0
+bathymetry = true
+samples-per-tile=256
+clip-high = 99999999999
+clip-low = -99999999999
+num-threads = 12
+scheduler = 4connected
+(...)
+```
+
+You can even combine parameters specified in both the command line and a config file (e.g., to use the same parameters for different input files). Just take into account that, if they appear twice, the options in the config file have preference over the ones specified on the command line.
