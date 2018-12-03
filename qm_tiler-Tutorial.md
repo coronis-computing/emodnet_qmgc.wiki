@@ -3,7 +3,7 @@
 We assume that you have all the dependencies of the project installed, that you got to compile the provided tools. 
 We also assume that you have both the tools and the Python scripts under the "scripts" folder available in your system path (use their full path on the commands below if this is not the case).
 
-In the next sections, we will guide you through the process of generating the tiles from a raster DEM.  
+In the next sections, we will guide you through the process of generating the tiles from a raster DTM.  
 
 ## Input data
 
